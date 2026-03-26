@@ -1,0 +1,34 @@
+﻿<Window x:Class="StudyPractice.PartnerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление/Редактирование" Width="500" Height="400"
+        WindowStartupLocation="CenterScreen">
+    <Grid Name="PartnerPanel" Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <TextBox Name="NameBox" Tag="Наименование" Text="{Binding Name}" Margin="0,5"/>
+            <TextBox Name="RatingBox" Tag="Рейтинг" Text="{Binding Rating}" Margin="0,5"/>
+            <TextBox Name="AddressBox" Tag="Адрес" Text="{Binding Address}" Margin="0,5"/>
+            <TextBox Name="DirnameBox" Tag="ФИО Директора" Text="{Binding Dirname}" Margin="0,5"/>
+            <TextBox Name="PhoneBox" Tag="Телефон" Text="{Binding Phone}" Margin="0,5"/>
+            <TextBox Name="EmailBox" Tag="Почта" Text="{Binding Email}" Margin="0,5"/>
+            <ComboBox Name="TypeComboBox" Margin="0,5"
+                      SelectedItem="{Binding Partnertype}">
+                <ComboBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding Name}"/>
+                    </DataTemplate>
+                </ComboBox.ItemTemplate>
+            </ComboBox>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,10,0,0">
+            <Button Content="Назад" Click="Button_OnClick_Back" Margin="0,0,10,0"/>
+            <Button Content="Сохранить" Click="Button_OnClick_Save"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,220 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\historywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\historywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\historywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\historywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\partnerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\partnerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\partnerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\partnerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\context\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\context\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|c:\\users\\\u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\studypractice\\studypractice\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D8F1D7C-3B1A-8E76-9B89-2774C9364CDC}|StudyPractice\\StudyPractice.csproj|solutionrelative:studypractice\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HistoryWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\HistoryWindow.xaml",
+              "RelativeDocumentMoniker": "StudyPractice\\HistoryWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\HistoryWindow.xaml",
+              "RelativeToolTip": "StudyPractice\\HistoryWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T12:35:11.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\App.xaml",
+              "RelativeDocumentMoniker": "StudyPractice\\App.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\App.xaml",
+              "RelativeToolTip": "StudyPractice\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T12:36:01.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartnerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\PartnerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "StudyPractice\\PartnerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\PartnerWindow.xaml.cs",
+              "RelativeToolTip": "StudyPractice\\PartnerWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:34:17.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HistoryWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\HistoryWindow.xaml.cs",
+              "RelativeDocumentMoniker": "StudyPractice\\HistoryWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\HistoryWindow.xaml.cs",
+              "RelativeToolTip": "StudyPractice\\HistoryWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:35:32.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\App.xaml.cs",
+              "RelativeDocumentMoniker": "StudyPractice\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\App.xaml.cs",
+              "RelativeToolTip": "StudyPractice\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:36:04.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PartnerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\PartnerWindow.xaml",
+              "RelativeDocumentMoniker": "StudyPractice\\PartnerWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\PartnerWindow.xaml",
+              "RelativeToolTip": "StudyPractice\\PartnerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T12:33:40.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "StudyPractice\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\MainWindow.xaml.cs",
+              "RelativeToolTip": "StudyPractice\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T11:15:29.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "StudyPractice\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\MainWindow.xaml",
+              "RelativeToolTip": "StudyPractice\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-25T11:15:36.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\Context\\Helper.cs",
+              "RelativeDocumentMoniker": "StudyPractice\\Context\\Helper.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\Context\\Helper.cs",
+              "RelativeToolTip": "StudyPractice\\Context\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:24:39.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Partner.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\Models\\Partner.cs",
+              "RelativeDocumentMoniker": "StudyPractice\\Models\\Partner.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\Models\\Partner.cs",
+              "RelativeToolTip": "StudyPractice\\Models\\Partner.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:28:47.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "StudyPractice\\Models\\Sale.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\Models\\Sale.cs",
+              "RelativeToolTip": "StudyPractice\\Models\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:32:09.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "StudyPractice\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440 9\\source\\repos\\StudyPractice\\StudyPractice\\Models\\Product.cs",
+              "RelativeToolTip": "StudyPractice\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:32:04.807Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
